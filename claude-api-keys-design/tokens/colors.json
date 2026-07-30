@@ -1,0 +1,90 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "core": {
+    "background": {
+      "value": "#ffffff",
+      "role": "background",
+      "name": "tw-ring-offset-color"
+    },
+    "accent": {
+      "value": "#5645a1",
+      "role": "accent",
+      "name": "accent-pro-100"
+    },
+    "text-primary": {
+      "value": "#000000",
+      "role": "text-primary",
+      "name": "brand-900"
+    },
+    "text-muted": {
+      "value": "#c2c0b6",
+      "role": "text-muted",
+      "name": "text-200"
+    },
+    "border": {
+      "value": "#1f1e1d",
+      "role": "border",
+      "name": "border-100"
+    }
+  },
+  "status": {
+    "warning": {
+      "value": "#b17506",
+      "role": "warning",
+      "name": "warning-100"
+    },
+    "danger": {
+      "value": "#c6613f",
+      "role": "danger",
+      "name": "brand-000"
+    },
+    "success": {
+      "value": "#459315",
+      "role": "success",
+      "name": "success-100"
+    }
+  },
+  "extended": {
+    "border-100": {
+      "value": "#dedcd1",
+      "role": "unknown",
+      "name": "border-100"
+    },
+    "color-256bc1": {
+      "value": "#256bc1",
+      "role": "info"
+    },
+    "text-400": {
+      "value": "#9c9a92",
+      "role": "unknown",
+      "name": "text-400"
+    },
+    "color-0b0b0b": {
+      "value": "#0b0b0b",
+      "role": "unknown"
+    },
+    "text-200": {
+      "value": "#3d3d3a",
+      "role": "unknown",
+      "name": "text-200"
+    },
+    "danger-100": {
+      "value": "#dd5353",
+      "role": "unknown",
+      "name": "danger-100"
+    },
+    "color-abb2bf": {
+      "value": "#abb2bf",
+      "role": "unknown"
+    },
+    "danger-000": {
+      "value": "#8a2424",
+      "role": "unknown",
+      "name": "danger-000"
+    }
+  },
+  "meta": {
+    "theme": "light",
+    "extracted": "2026-07-30"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "families": [
+    "anthropicSans",
+    "Anthropicons-Variable",
+    "SFMono-Regular"
+  ],
+  "scale": {
+    "heading-1": {
+      "fontFamily": "anthropicSans",
+      "fontSize": "52px",
+      "fontWeight": "700",
+      "lineHeight": null,
+      "source": "css"
+    },
+    "heading-2": {
+      "fontFamily": "anthropicSans",
+      "fontSize": "48px",
+      "fontWeight": "700",
+      "lineHeight": null,
+      "source": "css"
+    },
+    "heading-3": {
+      "fontFamily": "anthropicSans",
+      "fontSize": "40px",
+      "fontWeight": "700",
+      "lineHeight": null,
+      "source": "css"
+    },
+    "body": {
+      "fontFamily": "Anthropicons-Variable",
+      "fontSize": "1rem",
+      "fontWeight": "400",
+      "lineHeight": null,
+      "source": "css"
+    },
+    "caption": {
+      "fontFamily": "Anthropicons-Variable",
+      "fontSize": ".9rem",
+      "fontWeight": "400",
+      "lineHeight": null,
+      "source": "css"
+    },
+    "code": {
+      "fontFamily": "SFMono-Regular",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "lineHeight": null,
+      "source": "css"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "Anthropicons-Variable",
+      "src": "https://platform.claude.com/_next/static/media/anthropicons-variable.bd53aeed.woff2",
+      "format": "woff2",
+      "weight": "400"
+    },
+    {
+      "family": "anthropicMono",
+      "src": "https://platform.claude.com/_next/static/media/523cf6af84f7ca30-s.p.woff2",
+      "format": "woff2",
+      "weight": "300"
+    },
+    {
+      "family": "anthropicMono",
+      "src": "https://platform.claude.com/_next/static/media/53ec8e87eac70a53-s.p.woff2",
+      "format": "woff2",
+      "weight": "300"
+    },
+    {
+      "family": "anthropicSans",
+      "src": "https://platform.claude.com/_next/static/media/ab687e273440351c-s.p.woff2",
+      "format": "woff2",
+      "weight": "300"
+    },
+    {
+      "family": "anthropicSans",
+      "src": "https://platform.claude.com/_next/static/media/5803e49480b4c0aa-s.p.woff2",
+      "format": "woff2",
+      "weight": "300"
+    },
+    {
+      "family": "anthropicSerif",
+      "src": "https://platform.claude.com/_next/static/media/b13ce8d734b75fb0-s.p.woff2",
+      "format": "woff2",
+      "weight": "300"
+    },
+    {
+      "family": "anthropicSerif",
+      "src": "https://platform.claude.com/_next/static/media/fd1ce34334acb006-s.p.woff2",
+      "format": "woff2",
+      "weight": "300"
+    }
+  ],
+  "rules": {
+    "maxSizesPerScreen": 4,
+    "headingWeightRange": "600-700",
+    "bodyWeight": 400,
+    "lineHeightBody": 1.5,
+    "lineHeightHeading": 1.2
+  }
+}
